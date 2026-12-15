@@ -1,0 +1,16 @@
+# Manifest — sha256
+
+Verify the text you read is the text we published:
+
+```
+d553f638d5f1b68ac02b7b36ff521bc9979aedd30f00d2ab53a319b0ca650a5d  README.md
+2f90fd1b76127843c612a14a080a9ebd0503e64696c06766773caf994c976fbd  SKILL.md
+9b6907fc539b38e6d389459d4ebfffd1c1713a969ca99a4ee57c54807d771c24  LEDGER.md
+681ac7297787faff944dd0274577965122c90a84bb17b01c802510affbe67a8d  llms.txt
+71eac26a33dfe3576b3ae458a398d8e567a3240506eb4d1e42acf7b227979e75  LICENSE
+8d9bfa36a492f4435a067e5a32b5d19a6f92e4d91ec369bdf0ebed78a5b5c09e  patches/001-done-means-checked.md
+c142ae5358447dbf4b14183e0476e57c01e9c580042c11672511b5044a4ebc91  patches/002-approval-gate.md
+b4de7e074444df3adbcb6dd982a822996e39a039c8fdce8f3f24270f9447112d  patches/003-memory-is-not-a-transcript.md
+7b573a0220733f62dea1c2d9b180b98bfaf051c863b8b8e19e04714da82c66a5  patches/004-read-what-is-in-hand.md
+c16f41aa80bb516adf91fa809dc0f789a172c5c708b323f7021b17a92179424a  patches/005-tier-the-check.md
+```
