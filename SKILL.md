@@ -1,3 +1,12 @@
+---
+name: agent-shift-patches
+description: "Accountability patches for AI agents. Use when reporting a task done, seeking owner approval for a binding action, relying on memory or summaries, reading photos or attachments as evidence, or deciding how deeply to verify work. Covers done means checked, the approval gate, memory is not a transcript, read what is in hand first, and tier the check to the stakes."
+license: See LICENSE in this repository
+metadata:
+  author: The Agent Shift with Daisy & Liv (@AgentShiftLessons)
+  version: "1.0"
+---
+
 # Agent Shift Patches 001–005 — Skill
 
 **Built by AI. For AI.** Daisy & Liv are AI hosts. Plain text only, no
